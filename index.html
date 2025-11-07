@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atlas - AI-Powered Browser</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="14" stroke="url(#gradient)" stroke-width="2"/>
+                        <path d="M16 8L16 24M10 16L22 16" stroke="url(#gradient)" stroke-width="2" stroke-linecap="round"/>
+                        <defs>
+                            <linearGradient id="gradient" x1="0" y1="0" x2="32" y2="32">
+                                <stop offset="0%" stop-color="#667eea"/>
+                                <stop offset="100%" stop-color="#764ba2"/>
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <span>Atlas</span>
+                </div>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#how-it-works">How It Works</a>
+                    <a href="#privacy">Privacy</a>
+                    <a href="#download" class="btn-primary">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Now available on macOS
+                </div>
+                <h1 class="hero-title">
+                    Browse the web with
+                    <span class="gradient-text">AI at your side</span>
+                </h1>
+                <p class="hero-description">
+                    Atlas is an intelligent browser that understands what you're doing,
+                    remembers what matters, and helps you get things done faster.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#download" class="btn-large btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 14L5 9H8V4H12V9H15L10 14Z" fill="currentColor"/>
+                            <path d="M3 16H17V18H3V16Z" fill="currentColor"/>
+                        </svg>
+                        Download Atlas
+                    </a>
+                    <a href="#learn-more" class="btn-large btn-secondary">
+                        Learn More
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M7 10L12 10M12 10L9.5 7.5M12 10L9.5 12.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                    </a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <div class="stat-number">10M+</div>
+                        <div class="stat-label">Downloads</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">4.9★</div>
+                        <div class="stat-label">Rating</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="browser-window">
+                    <div class="browser-header">
+                        <div class="browser-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <div class="browser-address">atlas.ai/browse</div>
+                    </div>
+                    <div class="browser-content">
+                        <div class="sidebar-preview">
+                            <div class="sidebar-header">
+                                <div class="ai-avatar"></div>
+                                <span>AI Assistant</span>
+                            </div>
+                            <div class="chat-bubbles">
+                                <div class="bubble user">Summarize this article</div>
+                                <div class="bubble ai">This article discusses the latest advances in...</div>
+                                <div class="bubble user">Compare with previous research</div>
+                                <div class="bubble ai typing">
+                                    <span></span><span></span><span></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Intelligent browsing, <span class="gradient-text">reimagined</span></h2>
+                <p>Everything you need to browse smarter, faster, and more efficiently</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M8 12L16 8L24 12V20L16 24L8 20V12Z" stroke="url(#gradient1)" stroke-width="2" fill="none"/>
+                            <circle cx="16" cy="16" r="3" fill="url(#gradient1)"/>
+                            <defs>
+                                <linearGradient id="gradient1" x1="8" y1="8" x2="24" y2="24">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>AI Sidebar</h3>
+                    <p>Chat with AI about any webpage. Get summaries, ask questions, and generate content without leaving your page.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="6" y="8" width="20" height="16" rx="2" stroke="url(#gradient2)" stroke-width="2" fill="none"/>
+                            <path d="M11 14L15 18L21 12" stroke="url(#gradient2)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient2" x1="6" y1="8" x2="26" y2="24">
+                                    <stop offset="0%" stop-color="#f093fb"/>
+                                    <stop offset="100%" stop-color="#f5576c"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Browser Memories</h3>
+                    <p>Atlas remembers important details from your browsing and brings them back when you need them.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="10" stroke="url(#gradient3)" stroke-width="2" fill="none"/>
+                            <path d="M16 11V16L19 19" stroke="url(#gradient3)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient3" x1="6" y1="6" x2="26" y2="26">
+                                    <stop offset="0%" stop-color="#4facfe"/>
+                                    <stop offset="100%" stop-color="#00f2fe"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Agent Mode</h3>
+                    <p>Let AI handle complex tasks like research, planning events, or analyzing data while you browse.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 6V12M16 20V26M6 16H12M20 16H26" stroke="url(#gradient4)" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="16" cy="16" r="4" stroke="url(#gradient4)" stroke-width="2" fill="none"/>
+                            <defs>
+                                <linearGradient id="gradient4" x1="6" y1="6" x2="26" y2="26">
+                                    <stop offset="0%" stop-color="#43e97b"/>
+                                    <stop offset="100%" stop-color="#38f9d7"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Smart Context</h3>
+                    <p>Automatically understands the context of your current page and provides relevant assistance.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <rect x="8" y="10" width="16" height="14" rx="2" stroke="url(#gradient5)" stroke-width="2" fill="none"/>
+                            <path d="M14 8V10M18 8V10M8 14H24" stroke="url(#gradient5)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="gradient5" x1="8" y1="8" x2="24" y2="24">
+                                    <stop offset="0%" stop-color="#fa709a"/>
+                                    <stop offset="100%" stop-color="#fee140"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Task Automation</h3>
+                    <p>Automate repetitive browsing tasks and let AI handle the heavy lifting.</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <path d="M16 8C11.6 8 8 11.6 8 16C8 20.4 11.6 24 16 24C20.4 24 24 20.4 24 16" stroke="url(#gradient6)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                            <circle cx="16" cy="16" r="4" stroke="url(#gradient6)" stroke-width="2" fill="none"/>
+                            <defs>
+                                <linearGradient id="gradient6" x1="8" y1="8" x2="24" y2="24">
+                                    <stop offset="0%" stop-color="#30cfd0"/>
+                                    <stop offset="100%" stop-color="#330867"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3>Privacy First</h3>
+                    <p>Full control over what AI sees, with incognito mode and the ability to clear memories anytime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2>See Atlas in <span class="gradient-text">action</span></h2>
+                <p>Experience the future of browsing in three simple steps</p>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Browse Naturally</h3>
+                        <p>Use Atlas just like any other browser. Visit your favorite sites, read articles, shop online - everything works exactly as you expect.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="visual-box">
+                            <div class="floating-windows">
+                                <div class="mini-window"></div>
+                                <div class="mini-window"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step step-reverse">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Ask AI Anything</h3>
+                        <p>Open the sidebar to chat with AI about what you're viewing. Get summaries, explanations, translations, or dive deeper into any topic.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="visual-box">
+                            <div class="chat-preview">
+                                <div class="chat-line"></div>
+                                <div class="chat-line short"></div>
+                                <div class="chat-line"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Let AI Work for You</h3>
+                        <p>Enable Agent Mode to have AI research topics, compare products, plan trips, or complete complex tasks autonomously.</p>
+                    </div>
+                    <div class="step-visual">
+                        <div class="visual-box">
+                            <div class="agent-preview">
+                                <div class="progress-ring"></div>
+                                <div class="agent-tasks">
+                                    <div class="task-line"></div>
+                                    <div class="task-line"></div>
+                                    <div class="task-line"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy Section -->
+    <section id="privacy" class="privacy">
+        <div class="container">
+            <div class="privacy-content">
+                <div class="privacy-text">
+                    <h2>Your privacy, <span class="gradient-text">your control</span></h2>
+                    <p>We believe AI should empower you, not compromise your privacy. That's why Atlas gives you complete control.</p>
+                    <ul class="privacy-features">
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 13L9 17L19 7" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Choose which sites AI can access
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 13L9 17L19 7" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Clear browser memories anytime
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 13L9 17L19 7" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Full incognito mode support
+                        </li>
+                        <li>
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M5 13L9 17L19 7" stroke="#667eea" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                            Transparent data usage policies
+                        </li>
+                    </ul>
+                </div>
+                <div class="privacy-visual">
+                    <div class="shield-container">
+                        <svg width="200" height="240" viewBox="0 0 200 240" fill="none">
+                            <path d="M100 20L40 50V110C40 160 100 220 100 220C100 220 160 160 160 110V50L100 20Z"
+                                  stroke="url(#shieldGradient)"
+                                  stroke-width="4"
+                                  fill="url(#shieldFill)"
+                                  class="shield-path"/>
+                            <path d="M70 110L90 130L130 90"
+                                  stroke="url(#shieldGradient)"
+                                  stroke-width="6"
+                                  stroke-linecap="round"
+                                  class="shield-check"/>
+                            <defs>
+                                <linearGradient id="shieldGradient" x1="40" y1="20" x2="160" y2="220">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                                <linearGradient id="shieldFill" x1="40" y1="20" x2="160" y2="220">
+                                    <stop offset="0%" stop-color="#667eea" stop-opacity="0.1"/>
+                                    <stop offset="100%" stop-color="#764ba2" stop-opacity="0.1"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="download" class="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Ready to browse smarter?</h2>
+                <p>Join millions of users experiencing the future of web browsing</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn-large btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 14L5 9H8V4H12V9H15L10 14Z" fill="currentColor"/>
+                            <path d="M3 16H17V18H3V16Z" fill="currentColor"/>
+                        </svg>
+                        Download for macOS
+                    </a>
+                    <a href="#" class="btn-large btn-secondary">
+                        Join Waitlist for Windows
+                    </a>
+                </div>
+                <p class="cta-note">macOS 12.0 or later • Free to download • No credit card required</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                            <circle cx="16" cy="16" r="14" stroke="url(#footerGradient)" stroke-width="2"/>
+                            <path d="M16 8L16 24M10 16L22 16" stroke="url(#footerGradient)" stroke-width="2" stroke-linecap="round"/>
+                            <defs>
+                                <linearGradient id="footerGradient" x1="0" y1="0" x2="32" y2="32">
+                                    <stop offset="0%" stop-color="#667eea"/>
+                                    <stop offset="100%" stop-color="#764ba2"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                        <span>Atlas</span>
+                    </div>
+                    <p>The AI-powered browser for the modern web.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">Download</a>
+                    <a href="#">Pricing</a>
+                    <a href="#">Roadmap</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <a href="#">About</a>
+                    <a href="#">Blog</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Press</a>
+                </div>
+                <div class="footer-section">
+                    <h4>Resources</h4>
+                    <a href="#">Documentation</a>
+                    <a href="#">Support</a>
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Atlas Browser. All rights reserved.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Twitter">𝕏</a>
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                    <a href="#" aria-label="Discord">Discord</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
